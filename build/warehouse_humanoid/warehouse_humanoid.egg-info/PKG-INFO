@@ -1,0 +1,7 @@
+Metadata-Version: 2.1
+Name: warehouse-humanoid
+Version: 0.1.0
+Summary: Warehouse humanoid ROS2 simulation prototype with modular nodes.
+Maintainer: prototype
+Maintainer-email: prototype@example.com
+License: Apache-2.0

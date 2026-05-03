@@ -1,0 +1,3 @@
+C:\pixi_ws\ros2-windows\ros2-windows\Lib\site-packages\launch\logging\__init__.py:149: UserWarning: Cannot create a symlink to latest log directory: [WinError 1314] A required privilege is not held by the client: 'C:\\Users\\pc\\.ros\\log\\2026-05-03-12-37-12-161607-Ahnaf-12788' -> 'C:\\Users\\pc\\.ros\\log\\latest'
+
+  warnings.warn(

@@ -1,0 +1,30 @@
+[INFO] [launch]: All log files can be found below C:\Users\pc\.ros\log\2026-05-03-12-37-12-161607-Ahnaf-12788
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [zone_manager.EXE-1]: process started with pid [37928]
+[INFO] [navigator.EXE-2]: process started with pid [17984]
+[INFO] [perception_simulator.EXE-3]: process started with pid [7060]
+[INFO] [decision_engine.EXE-4]: process started with pid [37152]
+[INFO] [visiq_reporter.EXE-5]: process started with pid [2872]
+[INFO] [warehouse_visualizer.EXE-6]: process started with pid [31872]
+[INFO] [g1_command_bridge.EXE-7]: process started with pid [4752]
+[ERROR] [decision_engine.EXE-4]: process has died [pid 37152, exit code 4294967295, cmd 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid\decision_engine.EXE --ros-args'].
+[decision_engine.EXE-4] [INFO] [1777826233.290633300] [decision_engine]: Decision engine started.
+
+[ERROR] [g1_command_bridge.EXE-7]: process has died [pid 4752, exit code 4294967295, cmd 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid\g1_command_bridge.EXE --ros-args -r __node:=unitree_g1 --params-file C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\config\g1_params.yaml'].
+[g1_command_bridge.EXE-7] [INFO] [1777826233.312684300] [unitree_g1]: G1 command bridge started.
+
+[ERROR] [navigator.EXE-2]: process has died [pid 17984, exit code 4294967295, cmd 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid\navigator.EXE --ros-args'].
+[navigator.EXE-2] [INFO] [1777826233.243849700] [navigator]: Navigator started.
+
+[ERROR] [perception_simulator.EXE-3]: process has died [pid 7060, exit code 4294967295, cmd 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid\perception_simulator.EXE --ros-args'].
+[perception_simulator.EXE-3] [INFO] [1777826233.271898900] [perception_simulator]: Perception simulator started.
+
+[ERROR] [visiq_reporter.EXE-5]: process has died [pid 2872, exit code 4294967295, cmd 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid\visiq_reporter.EXE --ros-args'].
+[visiq_reporter.EXE-5] [INFO] [1777826233.244814400] [visiq_reporter]: VisiQ reporter started.
+
+[ERROR] [warehouse_visualizer.EXE-6]: process has died [pid 31872, exit code 4294967295, cmd 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid\warehouse_visualizer.EXE --ros-args'].
+[warehouse_visualizer.EXE-6] [INFO] [1777826233.317995800] [warehouse_visualizer]: Warehouse visualizer started.
+
+[ERROR] [zone_manager.EXE-1]: process has died [pid 37928, exit code 4294967295, cmd 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid\zone_manager.EXE --ros-args'].
+[zone_manager.EXE-1] [INFO] [1777826233.217762400] [zone_manager]: Zone manager started.
+

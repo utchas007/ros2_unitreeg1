@@ -1,0 +1,5 @@
+﻿unitree_g1:
+  ros__parameters:
+    robot_id: unitree_g1_01
+    command_topic: /unitree_g1/command_intent
+    estop_topic: /unitree_g1/estop

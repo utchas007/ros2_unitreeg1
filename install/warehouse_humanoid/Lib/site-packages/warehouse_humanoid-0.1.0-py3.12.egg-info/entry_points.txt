@@ -1,0 +1,11 @@
+[console_scripts]
+decision_engine = warehouse_humanoid.decision_engine:main
+g1_command_bridge = warehouse_humanoid.g1_command_bridge:main
+joint_state_zero_publisher = warehouse_humanoid.joint_state_zero_publisher:main
+navigator = warehouse_humanoid.navigator:main
+obstacle_interactive_editor = warehouse_humanoid.obstacle_interactive_editor:main
+perception_simulator = warehouse_humanoid.perception_simulator:main
+robot_pose_publisher = warehouse_humanoid.robot_pose_publisher:main
+visiq_reporter = warehouse_humanoid.visiq_reporter:main
+warehouse_visualizer = warehouse_humanoid.warehouse_visualizer:main
+zone_manager = warehouse_humanoid.zone_manager:main

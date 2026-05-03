@@ -1,0 +1,40 @@
+[1.453s] Invoking command in 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\src\warehouse_humanoid': PIXI_PROMPT=(pixi_ros2_jazzy) PYTHONPATH=C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\prefix_override;C:\pixi_ws\.pixi\envs\default\Lib\site-packages\colcon_core\task\python\colcon_distutils_commands;C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages; C:\pixi_ws\.pixi\envs\default\python.exe -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ..\..\build\warehouse_humanoid build --build-base C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build install --record C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\install.log --single-version-externally-managed install_data
+[1.844s] running egg_info
+[1.860s] writing ..\..\build\warehouse_humanoid\warehouse_humanoid.egg-info\PKG-INFO
+[1.860s] writing dependency_links to ..\..\build\warehouse_humanoid\warehouse_humanoid.egg-info\dependency_links.txt
+[1.860s] writing entry points to ..\..\build\warehouse_humanoid\warehouse_humanoid.egg-info\entry_points.txt
+[1.860s] writing requirements to ..\..\build\warehouse_humanoid\warehouse_humanoid.egg-info\requires.txt
+[1.860s] writing top-level names to ..\..\build\warehouse_humanoid\warehouse_humanoid.egg-info\top_level.txt
+[1.906s] reading manifest file '..\..\build\warehouse_humanoid\warehouse_humanoid.egg-info\SOURCES.txt'
+[1.922s] writing manifest file '..\..\build\warehouse_humanoid\warehouse_humanoid.egg-info\SOURCES.txt'
+[1.922s] running build
+[1.922s] running build_py
+[1.922s] running install
+[1.922s] running install_lib
+[1.953s] running install_data
+[1.969s] running install_egg_info
+[2.000s] removing 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages\warehouse_humanoid-0.1.0-py3.12.egg-info' (and everything under it)
+[2.000s] Copying ..\..\build\warehouse_humanoid\warehouse_humanoid.egg-info to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages\warehouse_humanoid-0.1.0-py3.12.egg-info
+[2.000s] running install_scripts
+[2.125s] Installing decision_engine-script.py script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[2.125s] Installing decision_engine.exe script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[2.125s] Installing g1_command_bridge-script.py script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[2.125s] Installing g1_command_bridge.exe script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[2.141s] Installing joint_state_zero_publisher-script.py script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[2.141s] Installing joint_state_zero_publisher.exe script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[2.141s] Installing navigator-script.py script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[2.141s] Installing navigator.exe script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[2.141s] Installing obstacle_interactive_editor-script.py script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[2.141s] Installing obstacle_interactive_editor.exe script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[2.141s] Installing perception_simulator-script.py script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[2.141s] Installing perception_simulator.exe script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[2.141s] Installing robot_pose_publisher-script.py script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[2.141s] Installing robot_pose_publisher.exe script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[2.141s] Installing visiq_reporter-script.py script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[2.141s] Installing visiq_reporter.exe script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[2.141s] Installing warehouse_visualizer-script.py script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[2.141s] Installing warehouse_visualizer.exe script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[2.141s] Installing zone_manager-script.py script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[2.141s] Installing zone_manager.exe script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[2.141s] writing list of installed files to 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\install.log'
+[2.172s] Invoked command in 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\src\warehouse_humanoid' returned '0': PIXI_PROMPT=(pixi_ros2_jazzy) PYTHONPATH=C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\prefix_override;C:\pixi_ws\.pixi\envs\default\Lib\site-packages\colcon_core\task\python\colcon_distutils_commands;C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages; C:\pixi_ws\.pixi\envs\default\python.exe -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ..\..\build\warehouse_humanoid build --build-base C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build install --record C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\install.log --single-version-externally-managed install_data

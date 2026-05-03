@@ -1,0 +1,3 @@
+@echo off
+cd /d C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws
+powershell -NoProfile -ExecutionPolicy Bypass -Command "Get-Process | Where-Object { $_.ProcessName -match 'rviz2|zone_manager|navigator|perception_simulator|decision_engine|visiq_reporter|warehouse_visualizer|g1_command_bridge|robot_pose_publisher|joint_state_zero_publisher|obstacle_interactive_editor|robot_state_publisher|ros2|pixi' } | Stop-Process -Force -ErrorAction SilentlyContinue; $env:RMW_IMPLEMENTATION='rmw_cyclonedds_cpp'; & 'C:\pixi_ws\ros2-windows\ros2-windows\setup.ps1'; & '.\install\setup.ps1'; ros2 launch warehouse_humanoid simulation_rviz.launch.py"

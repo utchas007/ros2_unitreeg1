@@ -1,0 +1,8 @@
+source;ros_domain_id.txt
+source;share\warehouse_humanoid\hook\pythonpath.ps1
+source;share\warehouse_humanoid\hook\pythonpath.bat
+source;share\warehouse_humanoid\hook\pythonpath.dsv
+source;ros_domain_id.txt
+source;share\warehouse_humanoid\hook\ament_prefix_path.ps1
+source;share\warehouse_humanoid\hook\ament_prefix_path.bat
+source;share\warehouse_humanoid\hook\ament_prefix_path.dsv

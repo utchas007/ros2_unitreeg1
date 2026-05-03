@@ -1,0 +1,12 @@
+﻿zones:
+  Dock:
+    x: 0.0
+    y: 0.0
+  Staging:
+    x: 4.0
+    y: 2.0
+  Picking:
+    x: 8.0
+    y: 1.0
+
+obstacles: []

@@ -1,0 +1,116 @@
+[0.384s] [34mcolcon[0m [1;30mDEBUG[0m [32mCommand line arguments: ['C:\\pixi_ws\\.pixi\\envs\\default\\Scripts\\colcon', 'build', '--packages-select', 'warehouse_humanoid'][0m
+[0.385s] [34mcolcon[0m [1;30mDEBUG[0m [32mParsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=16, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=['warehouse_humanoid'], packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x000001FEE42F21E0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x000001FEE4244680>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x000001FEE4244680>>, mixin_verb=('build',))[0m
+[0.465s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(colcon_meta) check parameters
+[0.465s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) check parameters
+[0.465s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) check parameters
+[0.465s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) check parameters
+[0.465s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(colcon_meta) discover
+[0.465s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) discover
+[0.465s] [34mcolcon.colcon_core.package_discovery[0m [1;30mINFO[0m Crawling recursively for packages in 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws'
+[0.466s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.466s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ignore'
+[0.466s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ignore_ament_install'
+[0.466s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['colcon_pkg']
+[0.466s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'colcon_pkg'
+[0.466s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['colcon_meta']
+[0.466s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'colcon_meta'
+[0.466s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['ros']
+[0.467s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'ros'
+[0.498s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['cmake', 'python']
+[0.498s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'cmake'
+[0.498s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'python'
+[0.498s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extensions ['python_setup_py']
+[0.498s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(.) by extension 'python_setup_py'
+[0.498s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.498s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) by extension 'ignore'
+[0.498s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(build) ignored
+[0.499s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.499s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) by extension 'ignore'
+[0.499s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(install) ignored
+[0.499s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.499s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) by extension 'ignore'
+[0.499s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(log) ignored
+[0.500s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.500s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'ignore'
+[0.500s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'ignore_ament_install'
+[0.500s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['colcon_pkg']
+[0.500s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'colcon_pkg'
+[0.500s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['colcon_meta']
+[0.500s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'colcon_meta'
+[0.500s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['ros']
+[0.500s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'ros'
+[0.501s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['cmake', 'python']
+[0.501s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'cmake'
+[0.501s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'python'
+[0.501s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extensions ['python_setup_py']
+[0.501s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src) by extension 'python_setup_py'
+[0.501s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src\warehouse_humanoid) by extensions ['ignore', 'ignore_ament_install']
+[0.501s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src\warehouse_humanoid) by extension 'ignore'
+[0.501s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src\warehouse_humanoid) by extension 'ignore_ament_install'
+[0.501s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src\warehouse_humanoid) by extensions ['colcon_pkg']
+[0.502s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src\warehouse_humanoid) by extension 'colcon_pkg'
+[0.502s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src\warehouse_humanoid) by extensions ['colcon_meta']
+[0.502s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src\warehouse_humanoid) by extension 'colcon_meta'
+[0.502s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src\warehouse_humanoid) by extensions ['ros']
+[0.502s] [34mcolcon.colcon_core.package_identification[0m [1;30mLevel 1[0m _identify(src\warehouse_humanoid) by extension 'ros'
+[0.506s] [34mcolcon.colcon_core.package_identification[0m [1;30mDEBUG[0m [32mPackage 'src\warehouse_humanoid' with type 'ros.ament_python' and name 'warehouse_humanoid'[0m
+[0.506s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(recursive) using defaults
+[0.506s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) discover
+[0.506s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(ignore) using defaults
+[0.506s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) discover
+[0.506s] [34mcolcon.colcon_core.package_discovery[0m [1;30mLevel 1[0m discover_packages(path) using defaults
+[0.529s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'warehouse_humanoid' build argument 'cmake_args' from command line to 'None'
+[0.529s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'warehouse_humanoid' build argument 'cmake_target' from command line to 'None'
+[0.529s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'warehouse_humanoid' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.529s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'warehouse_humanoid' build argument 'cmake_clean_cache' from command line to 'False'
+[0.529s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'warehouse_humanoid' build argument 'cmake_clean_first' from command line to 'False'
+[0.530s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'warehouse_humanoid' build argument 'cmake_force_configure' from command line to 'False'
+[0.530s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'warehouse_humanoid' build argument 'ament_cmake_args' from command line to 'None'
+[0.530s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'warehouse_humanoid' build argument 'catkin_cmake_args' from command line to 'None'
+[0.530s] [34mcolcon.colcon_core.verb[0m [1;30mLevel 5[0m set package 'warehouse_humanoid' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.530s] [34mcolcon.colcon_core.verb[0m [1;30mDEBUG[0m [32mBuilding package 'warehouse_humanoid' with the following arguments: {'ament_cmake_args': None, 'build_base': 'C:\\Users\\pc\\Desktop\\ros2_unitree\\warehouse_robot_ws\\build\\warehouse_humanoid', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': 'C:\\Users\\pc\\Desktop\\ros2_unitree\\warehouse_robot_ws\\install\\warehouse_humanoid', 'merge_install': False, 'path': 'C:\\Users\\pc\\Desktop\\ros2_unitree\\warehouse_robot_ws\\src\\warehouse_humanoid', 'symlink_install': False, 'test_result_base': None}[0m
+[0.530s] [34mcolcon.colcon_core.executor[0m [1;30mINFO[0m Executing jobs using 'parallel' executor
+[0.531s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mrun_until_complete[0m
+[0.531s] [34mcolcon.colcon_ros.task.ament_python.build[0m [1;30mINFO[0m Building ROS package in 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\src\warehouse_humanoid' with build type 'ament_python'
+[0.532s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('warehouse_humanoid', 'ament_prefix_path')
+[0.534s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_core.shell.sh': Not used on Windows systems
+[0.534s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\hook\ament_prefix_path.ps1'
+[0.535s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\hook\ament_prefix_path.bat'
+[0.536s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\hook\ament_prefix_path.dsv'
+[0.537s] [34mcolcon.colcon_ros_domain_id_coordinator.shell.ros_domain_id[0m [1;30mDEBUG[0m [32mAllocated ROS_DOMAIN_ID=52 for 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid'[0m
+[0.537s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'ros_domain_id' for command environment: 
+[1.137s] [34mcolcon.colcon_core.task.python.build[0m [1;30mINFO[0m Building Python package in 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\src\warehouse_humanoid'
+[1.138s] [34mcolcon.colcon_ros_domain_id_coordinator.shell.ros_domain_id[0m [1;30mDEBUG[0m [32mAllocated ROS_DOMAIN_ID=52 for 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid'[0m
+[1.138s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Skip shell extension 'ros_domain_id' for command environment: 
+[2.160s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoking command in 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\src\warehouse_humanoid': PIXI_PROMPT=(pixi_ros2_jazzy) PYTHONPATH=C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\prefix_override;C:\pixi_ws\.pixi\envs\default\Lib\site-packages\colcon_core\task\python\colcon_distutils_commands;C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages; C:\pixi_ws\.pixi\envs\default\python.exe -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ..\..\build\warehouse_humanoid build --build-base C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build install --record C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\install.log --single-version-externally-managed install_data[0m
+[2.951s] [34mcolcon.colcon_core.event_handler.log_command[0m [1;30mDEBUG[0m [32mInvoked command in 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\src\warehouse_humanoid' returned '0': PIXI_PROMPT=(pixi_ros2_jazzy) PYTHONPATH=C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\prefix_override;C:\pixi_ws\.pixi\envs\default\Lib\site-packages\colcon_core\task\python\colcon_distutils_commands;C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages; C:\pixi_ws\.pixi\envs\default\python.exe -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ..\..\build\warehouse_humanoid build --build-base C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build install --record C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\install.log --single-version-externally-managed install_data[0m
+[2.959s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid' for CMake module files
+[2.961s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid' for CMake config files
+[2.963s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\bin'
+[2.963s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\bin'
+[2.963s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\pkgconfig\warehouse_humanoid.pc'
+[2.963s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages'
+[2.964s] [34mcolcon.colcon_core.shell[0m [1;30mLevel 1[0m create_environment_hook('warehouse_humanoid', 'pythonpath')
+[2.964s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\hook\pythonpath.ps1'
+[2.964s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment hook 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\hook\pythonpath.bat'
+[2.965s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating environment descriptor 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\hook\pythonpath.dsv'
+[2.966s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m checking 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Scripts'
+[2.966s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_environment_scripts_only(warehouse_humanoid)
+[2.967s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\package.ps1'
+[2.968s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package script 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\package.bat'
+[2.969s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating package descriptor 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\package.dsv'
+[2.970s] [34mcolcon.colcon_core.environment[0m [1;30mLevel 1[0m create_file_with_runtime_dependencies(C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\colcon-core\packages\warehouse_humanoid)
+[2.970s] [34mcolcon.colcon_parallel_executor.executor.parallel[0m [1;30mDEBUG[0m [32mrun_until_complete finished with '0'[0m
+[2.970s] [34mcolcon.colcon_ros_domain_id_coordinator.shell.ros_domain_id[0m [1;30mDEBUG[0m [32mReleased ROS_DOMAIN_ID=52 for 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid'[0m
+[2.971s] [34mcolcon.colcon_core.event_reactor[0m [1;30mDEBUG[0m [32mjoining thread[0m
+[2.975s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_notification.desktop_notification.notify2': 'notify2' not found
+[2.975s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_notification.desktop_notification.notify_send': Not used on non-Linux systems
+[2.975s] [34mcolcon.colcon_core.plugin_system[0m [1;30mINFO[0m Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[2.975s] [34mcolcon.colcon_notification.desktop_notification[0m [1;30mINFO[0m Sending desktop notification using 'win32'
+[8.007s] [34mcolcon.colcon_core.event_reactor[0m [1;30mDEBUG[0m [32mjoined thread[0m
+[8.008s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\local_setup.ps1'
+[8.009s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix util module 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\_local_setup_util_ps1.py'
+[8.011s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\setup.ps1'
+[8.012s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix script 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\local_setup.bat'
+[8.013s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix util module 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\_local_setup_util_bat.py'
+[8.014s] [34mcolcon.colcon_core.shell[0m [1;30mINFO[0m Creating prefix chain script 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\setup.bat'

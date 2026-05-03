@@ -1,0 +1,38 @@
+[1.610s] Invoking command in 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\src\warehouse_humanoid': PIXI_PROMPT=(pixi_ros2_jazzy) PYTHONPATH=C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\prefix_override;C:\pixi_ws\.pixi\envs\default\Lib\site-packages\colcon_core\task\python\colcon_distutils_commands;C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages; C:\pixi_ws\.pixi\envs\default\python.exe -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ..\..\build\warehouse_humanoid build --build-base C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build install --record C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\install.log --single-version-externally-managed install_data
+[2.000s] running egg_info
+[2.016s] writing ..\..\build\warehouse_humanoid\warehouse_humanoid.egg-info\PKG-INFO
+[2.016s] writing dependency_links to ..\..\build\warehouse_humanoid\warehouse_humanoid.egg-info\dependency_links.txt
+[2.016s] writing entry points to ..\..\build\warehouse_humanoid\warehouse_humanoid.egg-info\entry_points.txt
+[2.016s] writing requirements to ..\..\build\warehouse_humanoid\warehouse_humanoid.egg-info\requires.txt
+[2.016s] writing top-level names to ..\..\build\warehouse_humanoid\warehouse_humanoid.egg-info\top_level.txt
+[2.063s] reading manifest file '..\..\build\warehouse_humanoid\warehouse_humanoid.egg-info\SOURCES.txt'
+[2.078s] writing manifest file '..\..\build\warehouse_humanoid\warehouse_humanoid.egg-info\SOURCES.txt'
+[2.078s] running build
+[2.078s] running build_py
+[2.078s] copying warehouse_humanoid\decision_engine.py -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build\lib\warehouse_humanoid
+[2.094s] copying warehouse_humanoid\navigator.py -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build\lib\warehouse_humanoid
+[2.094s] copying warehouse_humanoid\perception_simulator.py -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build\lib\warehouse_humanoid
+[2.094s] copying warehouse_humanoid\warehouse_visualizer.py -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build\lib\warehouse_humanoid
+[2.094s] running install
+[2.094s] running install_lib
+[2.110s] copying C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build\lib\warehouse_humanoid\decision_engine.py -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages\warehouse_humanoid
+[2.110s] copying C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build\lib\warehouse_humanoid\navigator.py -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages\warehouse_humanoid
+[2.125s] copying C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build\lib\warehouse_humanoid\perception_simulator.py -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages\warehouse_humanoid
+[2.125s] copying C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build\lib\warehouse_humanoid\warehouse_visualizer.py -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages\warehouse_humanoid
+[2.141s] byte-compiling C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages\warehouse_humanoid\decision_engine.py to decision_engine.cpython-312.pyc
+[2.141s] byte-compiling C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages\warehouse_humanoid\navigator.py to navigator.cpython-312.pyc
+[2.141s] byte-compiling C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages\warehouse_humanoid\perception_simulator.py to perception_simulator.cpython-312.pyc
+[2.141s] byte-compiling C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages\warehouse_humanoid\warehouse_visualizer.py to warehouse_visualizer.cpython-312.pyc
+[2.157s] running install_data
+[2.188s] running install_egg_info
+[2.203s] removing 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages\warehouse_humanoid-0.1.0-py3.12.egg-info' (and everything under it)
+[2.203s] Copying ..\..\build\warehouse_humanoid\warehouse_humanoid.egg-info to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages\warehouse_humanoid-0.1.0-py3.12.egg-info
+[2.219s] running install_scripts
+[2.344s] Installing decision_engine-script.py script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[2.360s] Installing decision_engine.exe script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[2.375s] Installing g1_command_bridge-script.py script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[2.375s] Installing g1_command_bridge.exe script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[2.375s] Installing joint_state_zero_publisher-script.py script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[2.375s] Installing joint_state_zero_publisher.exe script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[2.375s] error: [Errno 13] Permission denied: 'C:\\Users\\pc\\Desktop\\ros2_unitree\\warehouse_robot_ws\\install\\warehouse_humanoid\\lib\\warehouse_humanoid\\joint_state_zero_publisher.exe'
+[2.391s] Invoked command in 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\src\warehouse_humanoid' returned '1': PIXI_PROMPT=(pixi_ros2_jazzy) PYTHONPATH=C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\prefix_override;C:\pixi_ws\.pixi\envs\default\Lib\site-packages\colcon_core\task\python\colcon_distutils_commands;C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages; C:\pixi_ws\.pixi\envs\default\python.exe -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ..\..\build\warehouse_humanoid build --build-base C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build install --record C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\install.log --single-version-externally-managed install_data

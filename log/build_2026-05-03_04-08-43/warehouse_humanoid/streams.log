@@ -1,0 +1,261 @@
+[2.969s] Invoking command in 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\src\warehouse_humanoid': PYTHONPATH=C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\prefix_override;C:\pixi_ws\.pixi\envs\default\Lib\site-packages\colcon_core\task\python\colcon_distutils_commands;C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages;%PYTHONPATH% C:\pixi_ws\.pixi\envs\default\python.exe -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ..\..\build\warehouse_humanoid build --build-base C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build install --record C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\install.log --single-version-externally-managed install_data
+[3.594s] running egg_info
+[3.594s] creating ..\..\build\warehouse_humanoid\warehouse_humanoid.egg-info
+[3.625s] writing ..\..\build\warehouse_humanoid\warehouse_humanoid.egg-info\PKG-INFO
+[3.625s] writing dependency_links to ..\..\build\warehouse_humanoid\warehouse_humanoid.egg-info\dependency_links.txt
+[3.641s] writing entry points to ..\..\build\warehouse_humanoid\warehouse_humanoid.egg-info\entry_points.txt
+[3.641s] writing requirements to ..\..\build\warehouse_humanoid\warehouse_humanoid.egg-info\requires.txt
+[3.641s] writing top-level names to ..\..\build\warehouse_humanoid\warehouse_humanoid.egg-info\top_level.txt
+[3.641s] writing manifest file '..\..\build\warehouse_humanoid\warehouse_humanoid.egg-info\SOURCES.txt'
+[3.734s] reading manifest file '..\..\build\warehouse_humanoid\warehouse_humanoid.egg-info\SOURCES.txt'
+[3.750s] writing manifest file '..\..\build\warehouse_humanoid\warehouse_humanoid.egg-info\SOURCES.txt'
+[3.750s] running build
+[3.750s] running build_py
+[3.750s] creating C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build
+[3.750s] creating C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build\lib
+[3.750s] creating C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build\lib\warehouse_humanoid
+[3.750s] copying warehouse_humanoid\decision_engine.py -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build\lib\warehouse_humanoid
+[3.750s] copying warehouse_humanoid\g1_command_bridge.py -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build\lib\warehouse_humanoid
+[3.750s] copying warehouse_humanoid\joint_state_zero_publisher.py -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build\lib\warehouse_humanoid
+[3.750s] copying warehouse_humanoid\navigator.py -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build\lib\warehouse_humanoid
+[3.750s] copying warehouse_humanoid\obstacle_interactive_editor.py -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build\lib\warehouse_humanoid
+[3.750s] copying warehouse_humanoid\perception_simulator.py -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build\lib\warehouse_humanoid
+[3.750s] copying warehouse_humanoid\robot_pose_publisher.py -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build\lib\warehouse_humanoid
+[3.766s] copying warehouse_humanoid\visiq_reporter.py -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build\lib\warehouse_humanoid
+[3.766s] copying warehouse_humanoid\warehouse_visualizer.py -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build\lib\warehouse_humanoid
+[3.766s] copying warehouse_humanoid\zone_manager.py -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build\lib\warehouse_humanoid
+[3.766s] copying warehouse_humanoid\__init__.py -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build\lib\warehouse_humanoid
+[3.766s] running install
+[3.766s] running install_lib
+[3.812s] creating C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages\warehouse_humanoid
+[3.812s] copying C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build\lib\warehouse_humanoid\decision_engine.py -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages\warehouse_humanoid
+[3.812s] copying C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build\lib\warehouse_humanoid\g1_command_bridge.py -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages\warehouse_humanoid
+[3.812s] copying C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build\lib\warehouse_humanoid\joint_state_zero_publisher.py -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages\warehouse_humanoid
+[3.812s] copying C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build\lib\warehouse_humanoid\navigator.py -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages\warehouse_humanoid
+[3.828s] copying C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build\lib\warehouse_humanoid\obstacle_interactive_editor.py -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages\warehouse_humanoid
+[3.828s] copying C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build\lib\warehouse_humanoid\perception_simulator.py -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages\warehouse_humanoid
+[3.844s] copying C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build\lib\warehouse_humanoid\robot_pose_publisher.py -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages\warehouse_humanoid
+[3.844s] copying C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build\lib\warehouse_humanoid\visiq_reporter.py -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages\warehouse_humanoid
+[3.844s] copying C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build\lib\warehouse_humanoid\warehouse_visualizer.py -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages\warehouse_humanoid
+[3.844s] copying C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build\lib\warehouse_humanoid\zone_manager.py -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages\warehouse_humanoid
+[3.844s] copying C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build\lib\warehouse_humanoid\__init__.py -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages\warehouse_humanoid
+[3.844s] byte-compiling C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages\warehouse_humanoid\decision_engine.py to decision_engine.cpython-312.pyc
+[3.844s] byte-compiling C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages\warehouse_humanoid\g1_command_bridge.py to g1_command_bridge.cpython-312.pyc
+[3.844s] byte-compiling C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages\warehouse_humanoid\joint_state_zero_publisher.py to joint_state_zero_publisher.cpython-312.pyc
+[3.859s] byte-compiling C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages\warehouse_humanoid\navigator.py to navigator.cpython-312.pyc
+[3.859s] byte-compiling C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages\warehouse_humanoid\obstacle_interactive_editor.py to obstacle_interactive_editor.cpython-312.pyc
+[3.859s] byte-compiling C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages\warehouse_humanoid\perception_simulator.py to perception_simulator.cpython-312.pyc
+[3.859s] byte-compiling C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages\warehouse_humanoid\robot_pose_publisher.py to robot_pose_publisher.cpython-312.pyc
+[3.859s] byte-compiling C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages\warehouse_humanoid\visiq_reporter.py to visiq_reporter.cpython-312.pyc
+[3.859s] byte-compiling C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages\warehouse_humanoid\warehouse_visualizer.py to warehouse_visualizer.cpython-312.pyc
+[3.875s] byte-compiling C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages\warehouse_humanoid\zone_manager.py to zone_manager.cpython-312.pyc
+[3.875s] byte-compiling C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages\warehouse_humanoid\__init__.py to __init__.cpython-312.pyc
+[3.875s] running install_data
+[3.875s] creating C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\ament_index
+[3.875s] creating C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\ament_index\resource_index
+[3.875s] creating C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\ament_index\resource_index\packages
+[3.875s] copying resource\warehouse_humanoid -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\ament_index\resource_index\packages
+[3.875s] copying package.xml -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid
+[3.875s] creating C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\config
+[3.875s] copying config\g1_params.yaml -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\config
+[3.891s] copying config\zones.yaml -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\config
+[3.891s] creating C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\launch
+[3.891s] copying launch\simulation.launch.py -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\launch
+[3.891s] copying launch\simulation_rviz.launch.py -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\launch
+[3.891s] creating C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\rviz
+[3.891s] copying rviz\warehouse_sim.rviz -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\rviz
+[3.891s] creating C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf
+[3.891s] copying urdf\g1_29dof_rev_1_0.urdf -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf
+[3.906s] copying urdf\g1_29dof_with_hand_rev_1_0.urdf -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf
+[3.922s] copying urdf\unitree_g1_mock.urdf -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf
+[3.922s] creating C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[3.922s] copying urdf\g1_meshes\d455_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[3.937s] copying urdf\g1_meshes\Dex1_base_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[3.953s] copying urdf\g1_meshes\dex1_col_1.stl -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[3.969s] copying urdf\g1_meshes\dex1_col_2.stl -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[3.969s] copying urdf\g1_meshes\Dex1_finger_link_1.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[3.984s] copying urdf\g1_meshes\Dex1_finger_link_2.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[3.984s] copying urdf\g1_meshes\head_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.000s] copying urdf\g1_meshes\head_servo_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.000s] copying urdf\g1_meshes\left_ankle_pitch_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.000s] copying urdf\g1_meshes\left_ankle_roll_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.016s] copying urdf\g1_meshes\left_base_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.031s] copying urdf\g1_meshes\left_elbow_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.031s] copying urdf\g1_meshes\left_hand_index_0_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.047s] copying urdf\g1_meshes\left_hand_index_1_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.062s] copying urdf\g1_meshes\left_hand_middle_0_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.062s] copying urdf\g1_meshes\left_hand_middle_1_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.062s] copying urdf\g1_meshes\left_hand_palm_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.078s] copying urdf\g1_meshes\left_hand_thumb_0_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.109s] copying urdf\g1_meshes\left_hand_thumb_1_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.125s] copying urdf\g1_meshes\left_hand_thumb_2_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.141s] copying urdf\g1_meshes\left_hip_pitch_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.141s] copying urdf\g1_meshes\left_hip_roll_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.141s] copying urdf\g1_meshes\left_hip_yaw_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.156s] copying urdf\g1_meshes\left_index_1.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.156s] copying urdf\g1_meshes\left_index_2.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.156s] copying urdf\g1_meshes\left_index_force_sensor_1.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.172s] copying urdf\g1_meshes\left_index_force_sensor_2.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.172s] copying urdf\g1_meshes\left_index_force_sensor_3.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.172s] copying urdf\g1_meshes\left_knee_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.172s] copying urdf\g1_meshes\left_little_1.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.187s] copying urdf\g1_meshes\left_little_2.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.203s] copying urdf\g1_meshes\left_little_force_sensor_1.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.203s] copying urdf\g1_meshes\left_little_force_sensor_2.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.203s] copying urdf\g1_meshes\left_little_force_sensor_3.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.219s] copying urdf\g1_meshes\left_middle_1.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.234s] copying urdf\g1_meshes\left_middle_2.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.234s] copying urdf\g1_meshes\left_middle_force_sensor_1.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.250s] copying urdf\g1_meshes\left_middle_force_sensor_2.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.250s] copying urdf\g1_meshes\left_middle_force_sensor_3.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.281s] copying urdf\g1_meshes\left_palm_force_sensor.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.281s] copying urdf\g1_meshes\left_ring_1.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.297s] copying urdf\g1_meshes\left_ring_2.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.297s] copying urdf\g1_meshes\left_ring_force_sensor_1.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.312s] copying urdf\g1_meshes\left_ring_force_sensor_2.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.312s] copying urdf\g1_meshes\left_ring_force_sensor_3.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.312s] copying urdf\g1_meshes\left_rubber_hand.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.328s] copying urdf\g1_meshes\left_shoulder_pitch_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.344s] copying urdf\g1_meshes\left_shoulder_roll_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.344s] copying urdf\g1_meshes\left_shoulder_yaw_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.359s] copying urdf\g1_meshes\left_thumb_1.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.359s] copying urdf\g1_meshes\left_thumb_2.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.359s] copying urdf\g1_meshes\left_thumb_3.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.375s] copying urdf\g1_meshes\left_thumb_4.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.375s] copying urdf\g1_meshes\left_thumb_force_sensor_1.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.391s] copying urdf\g1_meshes\left_thumb_force_sensor_2.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.391s] copying urdf\g1_meshes\left_thumb_force_sensor_3.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.391s] copying urdf\g1_meshes\left_thumb_force_sensor_4.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.406s] copying urdf\g1_meshes\left_thumb_swing.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.406s] copying urdf\g1_meshes\left_wrist_pitch_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.422s] copying urdf\g1_meshes\left_wrist_pitch_link_5010.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.422s] copying urdf\g1_meshes\left_wrist_roll_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.437s] copying urdf\g1_meshes\left_wrist_roll_link_5010.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.437s] copying urdf\g1_meshes\left_wrist_roll_rubber_hand.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.453s] copying urdf\g1_meshes\left_wrist_yaw_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.453s] copying urdf\g1_meshes\left_wrist_yaw_link_5010.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.469s] copying urdf\g1_meshes\Link11_L.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.469s] copying urdf\g1_meshes\Link11_R.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.484s] copying urdf\g1_meshes\Link12_L.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.484s] copying urdf\g1_meshes\Link12_R.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.500s] copying urdf\g1_meshes\Link13_L.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.500s] copying urdf\g1_meshes\Link13_R.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.516s] copying urdf\g1_meshes\Link14_L.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.516s] copying urdf\g1_meshes\Link14_R.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.531s] copying urdf\g1_meshes\Link15_L.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.531s] copying urdf\g1_meshes\Link15_R.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.547s] copying urdf\g1_meshes\Link16_L.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.547s] copying urdf\g1_meshes\Link16_R.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.562s] copying urdf\g1_meshes\Link17_L.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.578s] copying urdf\g1_meshes\Link17_R.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.578s] copying urdf\g1_meshes\Link18_L.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.594s] copying urdf\g1_meshes\Link18_R.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.594s] copying urdf\g1_meshes\Link19_L.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.609s] copying urdf\g1_meshes\Link19_R.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.625s] copying urdf\g1_meshes\Link20_L.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.641s] copying urdf\g1_meshes\Link20_R.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.641s] copying urdf\g1_meshes\Link21_L.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.656s] copying urdf\g1_meshes\Link21_R.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.656s] copying urdf\g1_meshes\Link22_L.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.656s] copying urdf\g1_meshes\Link22_R.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.672s] copying urdf\g1_meshes\logo_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.672s] copying urdf\g1_meshes\L_hand_base_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.687s] copying urdf\g1_meshes\pelvis.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.687s] copying urdf\g1_meshes\pelvis_contour_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.703s] copying urdf\g1_meshes\right_ankle_pitch_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.719s] copying urdf\g1_meshes\right_ankle_roll_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.719s] copying urdf\g1_meshes\right_base_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.734s] copying urdf\g1_meshes\right_elbow_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.750s] copying urdf\g1_meshes\right_hand_index_0_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.766s] copying urdf\g1_meshes\right_hand_index_1_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.766s] copying urdf\g1_meshes\right_hand_middle_0_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.781s] copying urdf\g1_meshes\right_hand_middle_1_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.797s] copying urdf\g1_meshes\right_hand_palm_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.812s] copying urdf\g1_meshes\right_hand_thumb_0_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.812s] copying urdf\g1_meshes\right_hand_thumb_1_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.828s] copying urdf\g1_meshes\right_hand_thumb_2_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.844s] copying urdf\g1_meshes\right_hip_pitch_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.844s] copying urdf\g1_meshes\right_hip_roll_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.859s] copying urdf\g1_meshes\right_hip_yaw_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.859s] copying urdf\g1_meshes\right_index_1.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.875s] copying urdf\g1_meshes\right_index_2.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.875s] copying urdf\g1_meshes\right_index_force_sensor_1.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.891s] copying urdf\g1_meshes\right_index_force_sensor_2.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.906s] copying urdf\g1_meshes\right_index_force_sensor_3.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.922s] copying urdf\g1_meshes\right_knee_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.937s] copying urdf\g1_meshes\right_little_1.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.953s] copying urdf\g1_meshes\right_little_2.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.953s] copying urdf\g1_meshes\right_little_force_sensor_1.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.953s] copying urdf\g1_meshes\right_little_force_sensor_2.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.969s] copying urdf\g1_meshes\right_little_force_sensor_3.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.969s] copying urdf\g1_meshes\right_middle_1.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[4.984s] copying urdf\g1_meshes\right_middle_2.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.000s] copying urdf\g1_meshes\right_middle_force_sensor_1.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.000s] copying urdf\g1_meshes\right_middle_force_sensor_2.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.000s] copying urdf\g1_meshes\right_middle_force_sensor_3.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.016s] copying urdf\g1_meshes\right_palm_force_sensor.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.016s] copying urdf\g1_meshes\right_ring_1.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.031s] copying urdf\g1_meshes\right_ring_2.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.047s] copying urdf\g1_meshes\right_ring_force_sensor_1.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.047s] copying urdf\g1_meshes\right_ring_force_sensor_2.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.047s] copying urdf\g1_meshes\right_ring_force_sensor_3.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.062s] copying urdf\g1_meshes\right_rubber_hand.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.078s] copying urdf\g1_meshes\right_shoulder_pitch_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.078s] copying urdf\g1_meshes\right_shoulder_roll_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.094s] copying urdf\g1_meshes\right_shoulder_yaw_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.109s] copying urdf\g1_meshes\right_thumb_1.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.109s] copying urdf\g1_meshes\right_thumb_2.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.125s] copying urdf\g1_meshes\right_thumb_3.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.125s] copying urdf\g1_meshes\right_thumb_4.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.141s] copying urdf\g1_meshes\right_thumb_force_sensor_1.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.156s] copying urdf\g1_meshes\right_thumb_force_sensor_2.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.156s] copying urdf\g1_meshes\right_thumb_force_sensor_3.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.172s] copying urdf\g1_meshes\right_thumb_force_sensor_4.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.172s] copying urdf\g1_meshes\right_wrist_pitch_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.406s] copying urdf\g1_meshes\right_wrist_pitch_link_5010.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.422s] copying urdf\g1_meshes\right_wrist_roll_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.437s] copying urdf\g1_meshes\right_wrist_roll_link_5010.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.437s] copying urdf\g1_meshes\right_wrist_roll_rubber_hand.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.469s] copying urdf\g1_meshes\right_wrist_yaw_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.469s] copying urdf\g1_meshes\right_wrist_yaw_link_5010.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.484s] copying urdf\g1_meshes\R_hand_base_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.484s] copying urdf\g1_meshes\torso_constraint_L_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.516s] copying urdf\g1_meshes\torso_constraint_L_rod_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.516s] copying urdf\g1_meshes\torso_constraint_R_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.531s] copying urdf\g1_meshes\torso_constraint_R_rod_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.531s] copying urdf\g1_meshes\torso_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.547s] copying urdf\g1_meshes\torso_link_23dof_rev_1_0.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.578s] copying urdf\g1_meshes\torso_link_rev_1_0.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.594s] copying urdf\g1_meshes\waist_constraint_L.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.609s] copying urdf\g1_meshes\waist_constraint_R.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.609s] copying urdf\g1_meshes\waist_roll_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.625s] copying urdf\g1_meshes\waist_roll_link_rev_1_0.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.641s] copying urdf\g1_meshes\waist_support_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.656s] copying urdf\g1_meshes\waist_yaw_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.656s] copying urdf\g1_meshes\waist_yaw_link_rev_1_0.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.672s] copying urdf\g1_meshes\xl330_link.STL -> C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\share\warehouse_humanoid\urdf\g1_meshes
+[5.687s] running install_egg_info
+[5.750s] Copying ..\..\build\warehouse_humanoid\warehouse_humanoid.egg-info to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages\warehouse_humanoid-0.1.0-py3.12.egg-info
+[5.766s] running install_scripts
+[6.078s] Installing decision_engine-script.py script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[6.078s] Installing decision_engine.exe script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[6.078s] Installing g1_command_bridge-script.py script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[6.078s] Installing g1_command_bridge.exe script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[6.078s] Installing joint_state_zero_publisher-script.py script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[6.078s] Installing joint_state_zero_publisher.exe script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[6.078s] Installing navigator-script.py script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[6.078s] Installing navigator.exe script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[6.078s] Installing obstacle_interactive_editor-script.py script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[6.078s] Installing obstacle_interactive_editor.exe script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[6.094s] Installing perception_simulator-script.py script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[6.094s] Installing perception_simulator.exe script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[6.094s] Installing robot_pose_publisher-script.py script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[6.094s] Installing robot_pose_publisher.exe script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[6.094s] Installing visiq_reporter-script.py script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[6.094s] Installing visiq_reporter.exe script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[6.094s] Installing warehouse_visualizer-script.py script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[6.094s] Installing warehouse_visualizer.exe script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[6.094s] Installing zone_manager-script.py script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[6.094s] Installing zone_manager.exe script to C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\lib\warehouse_humanoid
+[6.094s] writing list of installed files to 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\install.log'
+[6.125s] Invoked command in 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\src\warehouse_humanoid' returned '0': PYTHONPATH=C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\prefix_override;C:\pixi_ws\.pixi\envs\default\Lib\site-packages\colcon_core\task\python\colcon_distutils_commands;C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\warehouse_humanoid\Lib\site-packages;%PYTHONPATH% C:\pixi_ws\.pixi\envs\default\python.exe -W ignore:setup.py install is deprecated setup.py egg_info --egg-base ..\..\build\warehouse_humanoid build --build-base C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\build install --record C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\build\warehouse_humanoid\install.log --single-version-externally-managed install_data
