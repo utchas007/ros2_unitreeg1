@@ -1,6 +1,6 @@
-﻿# Warehouse Humanoid ROS2 Prototype (Unitree G1)
+﻿# Warehouse Humanoid ROS2 (Unitree G1)
 
-This prototype is structured for Unitree G1 integration with modular ROS2 nodes.
+This is structured for Unitree G1 integration with modular ROS2 nodes.
 
 ## Nodes
 
@@ -47,6 +47,14 @@ cd warehouse_robot_ws
 colcon build --packages-select warehouse_humanoid
 ```
 
+## Start Program (Windows + Pixi)
+
+From any PowerShell location, run:
+
+```powershell
+pixi run --manifest-path C:\pixi_ws --executable powershell -NoProfile -NoExit -Command "& 'C:\pixi_ws\ros2-windows\ros2-windows\setup.ps1'; & 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\setup.ps1'; ros2 launch warehouse_humanoid simulation_rviz.launch.py"
+```
+
 ## Run Full Prototype
 
 ```bash
@@ -67,6 +75,35 @@ ros2 launch warehouse_humanoid simulation_rviz.launch.py
 3. Choose the `Interact` tool and drag the red obstacle handles on the XY plane.
 4. The new positions are pushed into `/warehouse/zones` through `/warehouse/obstacles_override`, so perception and reroute logic react immediately.
 
+## Logs for Required Outputs
+
+### Decision Output Logs
+
+This shows:
+- If dock is blocked -> `Flag delay event`
+- If path obstructed -> `Stop and request reroute`
+- If zone check complete -> `Mark zone task complete`
+
+```powershell
+pixi run --manifest-path C:\pixi_ws --executable powershell -NoProfile -Command "& 'C:\pixi_ws\ros2-windows\ros2-windows\setup.ps1'; & 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\setup.ps1'; ros2 topic echo /visiq/updates"
+```
+
+### Perception / Event Detection Logs
+
+This shows:
+- Obstacle detection (for example blocked dock/path obstruction)
+- Object/event triggers (for example pallet present or congestion)
+
+```powershell
+pixi run --manifest-path C:\pixi_ws --executable powershell -NoProfile -Command "& 'C:\pixi_ws\ros2-windows\ros2-windows\setup.ps1'; & 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\setup.ps1'; ros2 topic echo /warehouse/events"
+```
+
+Single sample only:
+
+```powershell
+pixi run --manifest-path C:\pixi_ws --executable powershell -NoProfile -Command "& 'C:\pixi_ws\ros2-windows\ros2-windows\setup.ps1'; & 'C:\Users\pc\Desktop\ros2_unitree\warehouse_robot_ws\install\setup.ps1'; ros2 topic echo /warehouse/events --once"
+```
+
 ## G1 Parameters
 
 See `config/g1_params.yaml`:
@@ -74,9 +111,5 @@ See `config/g1_params.yaml`:
 - `robot_id`
 - `command_topic`
 - `estop_topic`
-
-## Hardware Integration Note
-
-`g1_command_bridge` is the hardware abstraction point. Replace or extend it with Unitree SDK publishers/subscribers (or a ROS2 driver bridge) without changing the rest of the autonomy stack.
 
 
